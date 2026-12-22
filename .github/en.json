@@ -97,6 +97,43 @@
 "DND5E.AbbreviationSR": "SR",
 
 "DND5E.ABILITY": {
+  "Assignment": {
+    "Action": {
+      "ChooseAnotherMethod": "Choose Another Method",
+      "DecreaseScore": "Decrease Score",
+      "FinalizeScores": "Finalize Scores",
+      "IncreaseScore": "Increase Score",
+      "SelectMethod": "Select {method}"
+    },
+    "PointCost": {
+      "Hint": "You have {points} points to spend on your ability scores.",
+      "Label": "Point Cost",
+      "Maximum": "Maximum",
+      "Points": {
+        "one": "{number} point",
+        "other": "{number} points"
+      },
+      "Table": {
+        "Caption": "Ability Score Point Costs",
+        "Cost": "Cost",
+        "Score": "Score"
+      }
+    },
+    "RandomGeneration": {
+      "Hint": "Roll {formula} and record the total {count} times.",
+      "Label": "Random Generation",
+      "MessageFlavor": "Ability Score Rolls"
+    },
+    "ScoringMethods": {
+      "Hint": "Determine your ability scores by using one of the following three methods. Your DM might prefer you to use a particular one.",
+      "Title": "Scoring Methods"
+    },
+    "StandardArray": {
+      "Hint": "Use the following {count} scores for your abilities: {array}.",
+      "Label": "Standard Array"
+    },
+    "Title": "Determine Ability Scores"
+  },
   "Configure": {
     "AttackLabel": "{ability} Attack",
     "CheckLabel": "{ability} Check",
@@ -2586,7 +2623,7 @@
 "DND5E.DeathSaveFailures": "Failures",
 "DND5E.DeathSaveRoll": "Roll a Death Saving Throw",
 "DND5E.DeathSavingThrow": "Death Saving Throw",
-"DND5E.DeathSaveUnnecessary": "You do not need to roll death saves because you have a positive number of hit points or have already reached 3 successes or failures.",
+"DND5E.DeathSaveUnnecessary": "You do not need to roll death saves because you have a positive number of hit points or have already reached the required successes or failures.",
 
 "DND5E.DEATH": {
   "FIELDS": {
@@ -2602,9 +2639,9 @@
     }
   },
   "Outcome": {
-    "death": "{name} has died with 3 death save failures!",
+    "death": "{name} has died with {failures} death save failures!",
     "revive": "{name} critically succeeded on a death saving throw and has regained 1 Hit Point!",
-    "stable": "{name} has survived with 3 death save successes and is now stable!"
+    "stable": "{name} has survived with {successes} death save successes and is now stable!"
   }
 },
 
